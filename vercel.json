@@ -1,7 +1,7 @@
 {
-  "installCommand": "npm --prefix site install",
-  "buildCommand": "npm --prefix site run build",
-  "outputDirectory": "site/.vitepress/dist",
+  "installCommand": "npm install",
+  "buildCommand": "npm run build",
+  "outputDirectory": ".vitepress/dist",
   "headers": [
     {
       "source": "/sw.js",
