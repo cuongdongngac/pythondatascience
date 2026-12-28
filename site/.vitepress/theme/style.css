@@ -312,35 +312,16 @@ html[data-bilingual-mode='both'] .chapter-pill {
   }
 }
 
-/* Smooth collapsible left sidebar on desktop */
+/* Drag-to-resize left sidebar on desktop */
+html.sidebar-resizing,
+html.sidebar-resizing * {
+  user-select: none !important;
+  cursor: ew-resize !important;
+}
+
 @media (min-width: 960px) {
-  .VPSidebar {
-    transition: transform 0.25s ease, opacity 0.2s ease !important;
-  }
-
-  .VPContent.has-sidebar {
-    transition: padding-left 0.25s ease;
-  }
-
-  html.sidebar-collapsed .VPSidebar {
-    transform: translateX(-100%) !important;
-    opacity: 0;
-    pointer-events: none;
-  }
-
-  html.sidebar-collapsed .VPContent.has-sidebar {
-    padding-left: 0 !important;
-    padding-right: 0 !important;
-  }
-
-  html.sidebar-collapsed .VPDoc {
-    padding-left: 56px !important;
-    padding-right: 32px !important;
-  }
-
-  html.sidebar-collapsed .VPDoc .content,
-  html.sidebar-collapsed .VPDoc .content-container {
-    max-width: 1280px !important;
+  html.sidebar-resizing .VPSidebar {
+    transition: none !important;
   }
 }
 

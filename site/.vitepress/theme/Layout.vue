@@ -11,7 +11,7 @@
           <ChapterNav placement="bottom" />
         </div>
       </div>
-      <SidebarToggle />
+      <SidebarResize />
       <PwaInstall />
     </template>
   </Layout>
@@ -24,7 +24,7 @@ import ChapterNav from './components/ChapterNav.vue';
 import FigLangControl from './components/FigLangControl.vue';
 import LanguageToggle from './components/LanguageToggle.vue';
 import PwaInstall from './components/PwaInstall.vue';
-import SidebarToggle from './components/SidebarToggle.vue';
+import SidebarResize from './components/SidebarResize.vue';
 import { initBilingualMode } from './composables/useBilingualMode';
 import figsData from '../data/figs.json';
 
