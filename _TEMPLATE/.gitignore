@@ -1,8 +1,0 @@
-*.pdf
-node_modules/
-_tools/node_modules/
-site/node_modules/
-site/.vitepress/cache/
-site/.vitepress/dist/
-site/.npm-cache/
-_work/

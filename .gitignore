@@ -6,3 +6,4 @@ site/.vitepress/cache/
 site/.vitepress/dist/
 site/.npm-cache/
 _work/
+_TEMPLATE/
