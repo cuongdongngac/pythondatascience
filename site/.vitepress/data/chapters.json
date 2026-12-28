@@ -1,0 +1,86 @@
+[
+  {
+    "id": "home",
+    "shortVi": "Trang chủ",
+    "shortEn": "Home",
+    "labelVi": "Trang chủ · Lộ trình",
+    "labelEn": "Home · Roadmap",
+    "titleVi": "Lộ trình toàn sách",
+    "titleEn": "Book Roadmap",
+    "prefix": "/",
+    "link": "/",
+    "ready": true
+  },
+  {
+    "id": "ch00",
+    "shortVi": "Mở đầu",
+    "shortEn": "Preface",
+    "labelVi": "Mở đầu · Lời nói đầu",
+    "labelEn": "Preface · Preface",
+    "titleVi": "Lời nói đầu",
+    "titleEn": "Preface",
+    "prefix": "/ch00/",
+    "link": "/ch00/preface",
+    "ready": true
+  },
+  {
+    "id": "ch01",
+    "shortVi": "Ch 1",
+    "shortEn": "Ch 1",
+    "labelVi": "Ch 1 · IPython: Vượt xa Python thường",
+    "labelEn": "Ch 1 · IPython: Beyond Normal Python",
+    "titleVi": "IPython: Vượt xa Python thường",
+    "titleEn": "IPython: Beyond Normal Python",
+    "prefix": "/ch01/",
+    "link": "/ch01/ipython",
+    "ready": true
+  },
+  {
+    "id": "ch02",
+    "shortVi": "Ch 2",
+    "shortEn": "Ch 2",
+    "labelVi": "Ch 2 · Giới thiệu NumPy",
+    "labelEn": "Ch 2 · Introduction to NumPy",
+    "titleVi": "Giới thiệu NumPy",
+    "titleEn": "Introduction to NumPy",
+    "prefix": "/ch02/",
+    "link": "/ch02/numpy",
+    "ready": true
+  },
+  {
+    "id": "ch03",
+    "shortVi": "Ch 3",
+    "shortEn": "Ch 3",
+    "labelVi": "Ch 3 · Thao tác dữ liệu với Pandas",
+    "labelEn": "Ch 3 · Data Manipulation with Pandas",
+    "titleVi": "Thao tác dữ liệu với Pandas",
+    "titleEn": "Data Manipulation with Pandas",
+    "prefix": "/ch03/",
+    "link": "/ch03/pandas",
+    "ready": true
+  },
+  {
+    "id": "ch04",
+    "shortVi": "Ch 4",
+    "shortEn": "Ch 4",
+    "labelVi": "Ch 4 · Trực quan hóa với Matplotlib",
+    "labelEn": "Ch 4 · Visualization with Matplotlib",
+    "titleVi": "Trực quan hóa với Matplotlib",
+    "titleEn": "Visualization with Matplotlib",
+    "prefix": "/ch04/",
+    "link": "/ch04/matplotlib",
+    "ready": true
+  },
+  {
+    "id": "ch05",
+    "shortVi": "Ch 5",
+    "shortEn": "Ch 5",
+    "labelVi": "Ch 5 · Học máy",
+    "labelEn": "Ch 5 · Machine Learning",
+    "titleVi": "Học máy",
+    "titleEn": "Machine Learning",
+    "prefix": "/ch05/",
+    "link": "/ch05/machine-learning",
+    "ready": true
+  }
+]
