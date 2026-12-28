@@ -1,18 +1,18 @@
 :root {
   --vp-layout-max-width: 1560px;
-  --vp-c-brand-1: #2563eb;
-  --vp-c-brand-2: #1d4ed8;
-  --vp-c-brand-3: #1e40af;
-  --vp-c-brand-soft: rgba(37, 99, 235, 0.12);
+  --vp-c-brand-1: #0d7a5f;
+  --vp-c-brand-2: #09614b;
+  --vp-c-brand-3: #064938;
+  --vp-c-brand-soft: #e3f5ef;
   --book-safe-top: env(safe-area-inset-top, 0px);
   --book-nav-offset: calc(var(--vp-nav-height) + var(--book-safe-top));
 }
 
 .dark {
-  --vp-c-brand-1: #60a5fa;
-  --vp-c-brand-2: #3b82f6;
-  --vp-c-brand-3: #2563eb;
-  --vp-c-brand-soft: rgba(96, 165, 250, 0.16);
+  --vp-c-brand-1: #33c79e;
+  --vp-c-brand-2: #2aa982;
+  --vp-c-brand-3: #0d7a5f;
+  --vp-c-brand-soft: rgba(51, 199, 158, 0.16);
 }
 
 html {
@@ -226,12 +226,27 @@ html[data-bilingual-mode='both'] .nav-bi .nav-en {
 }
 
 /* Left sidebar content is always left-aligned */
-.VPSidebarItem .text,
-.VPSidebarItem .text .nav-bi,
-.VPSidebarItem .text .nav-vi,
-.VPSidebarItem .text .nav-en {
-  text-align: left;
-  align-items: flex-start;
+.VPSidebar .VPSidebarItem .item .text,
+.VPSidebar .VPSidebarItem .item .text .nav-bi,
+.VPSidebar .VPSidebarItem .item .text .nav-vi,
+.VPSidebar .VPSidebarItem .item .text .nav-en {
+  text-align: left !important;
+  align-items: flex-start !important;
+  justify-content: flex-start !important;
+}
+
+.VPSidebar .VPSidebarItem .item .text .nav-bi {
+  width: 100%;
+}
+
+/* Single-column modes show exactly one navigation language */
+html[data-bilingual-mode='vi'] .nav-bi .nav-en,
+html:not([data-bilingual-mode]) .nav-bi .nav-en {
+  display: none !important;
+}
+
+html[data-bilingual-mode='en'] .nav-bi .nav-vi {
+  display: none !important;
 }
 
 html[data-bilingual-mode='both'] .chapter-pill {

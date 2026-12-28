@@ -102,14 +102,15 @@ onBeforeUnmount(() => {
   bottom: 0;
   z-index: 50;
   display: flex;
-  justify-content: center;
+  justify-content: flex-start;
+  text-align: left;
   padding: 8px 12px calc(8px + env(safe-area-inset-bottom, 0px));
   background: var(--vp-c-bg-soft);
   border-top: 1px solid var(--vp-c-divider);
 }
 
 .chapter-dock-inner {
-  width: min(960px, 100%);
+  width: 100%;
 }
 
 .VPContent {
