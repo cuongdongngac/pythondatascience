@@ -1,0 +1,41 @@
+// KHUNG chapters.json — copy thành chapters.json rồi nhân mẫu cho toàn bộ sách.
+// Mỗi chương: id = chXX, prefix = "/chXX/", link = trang đầu chương.
+// "ready": false cho chương chưa làm xong (pill hiện nét đứt, không bấm được).
+[
+  {
+    "id": "home",
+    "shortVi": "Trang chủ",
+    "shortEn": "Home",
+    "labelVi": "Trang chủ · Lộ trình",
+    "labelEn": "Home · Roadmap",
+    "titleVi": "Lộ trình toàn sách",
+    "titleEn": "Book Roadmap",
+    "prefix": "/",
+    "link": "/",
+    "ready": true
+  },
+  {
+    "id": "ch00",
+    "shortVi": "Mở đầu",
+    "shortEn": "Intro",
+    "labelVi": "Mở đầu · {{TEN_MO_DAU_VI}}",
+    "labelEn": "Intro · {{TEN_MO_DAU_EN}}",
+    "titleVi": "{{TIEU_DE_TRANG_MO_DAU_VI}}",
+    "titleEn": "{{TIEU_DE_TRANG_MO_DAU_EN}}",
+    "prefix": "/ch00/",
+    "link": "/ch00/{{slug-mo-dau}}",
+    "ready": true
+  },
+  {
+    "id": "ch01",
+    "shortVi": "Ch 1",
+    "shortEn": "Ch 1",
+    "labelVi": "Ch 1 · {{TEN_CHUONG_1_VI}}",
+    "labelEn": "Ch 1 · {{TEN_CHUONG_1_EN}}",
+    "titleVi": "{{TIEU_DE_CHUONG_1_VI}}",
+    "titleEn": "{{TIEU_DE_CHUONG_1_EN}}",
+    "prefix": "/ch01/",
+    "link": "/ch01/{{slug-chuong-1}}",
+    "ready": false
+  }
+]

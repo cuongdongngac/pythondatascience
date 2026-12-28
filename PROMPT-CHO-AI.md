@@ -23,9 +23,10 @@ trong `source-pdf/` thành website học song ngữ hoàn chỉnh trên khung c�
 
 ## 1. Nguyên tắc bất di bất dịch
 
-- **KHÔNG sửa** `site/.vitepress/theme/` (9 components + 2 composables đã chuẩn).
+- **KHÔNG sửa** `site/.vitepress/theme/` (11 components + 2 composables đã chuẩn, gồm thêm `BiHeading` và `CodeCaption`).
 - **KHÔNG dùng i18n 2 URL** — mọi nội dung Anh–Việt chung 1 trang qua `<Parallel>`.
 - Mọi text trong sách phải qua `<Parallel>` (`#en` + `#vi` cân bằng).
+- Tiêu đề H1/H2 dùng `<BiHeading>` (`en` + `vi` + `anchor` khớp link sidebar); code dùng chung đặt sau `<CodeCaption>` (không lặp code trong 2 cột).
 - Tham chiếu hình trong bài luôn dùng `<FigRef>`; ảnh đặt trong
   `<figure id="fig-X-Y" data-figs="X.Y">` (xem `MAU-TRANG-SACH.md`).
 - Chuỗi YAML có dấu `:` phải đặt trong ngoặc kép `"`.

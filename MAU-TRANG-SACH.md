@@ -10,6 +10,7 @@
 ---
 title: "Chapter 1: {{Ten chuong tieng Anh}}"
 description: "{{Mo ta ngan tieng Viet co dau hai cham : thi nho dat trong ngoac kep}}"
+aside: false
 prev:
   text: "<span class=\"nav-bi\"><span class=\"nav-vi\">{{Ten muc truoc VI}}</span><span class=\"nav-en\">{{Previous EN}}</span></span>"
   link: "/ch00/{{slug-truoc}}"
@@ -18,24 +19,7 @@ next:
   link: "/ch02/{{slug-sau}}"
 ---
 
-# Chapter 1: {{Ten chuong tieng Anh}}
-
-<p class="chapter-subtitle-vi">{{Ten chuong tieng Viet}}</p>
-
-<CalloutBox type="takeaway" badge="Epigraph · Câu chốt đầu chương">
-<Parallel compact>
-<template #en>
-
-> "{{Mot cau trich mo dau chuong bang tieng Anh.}}"
-
-</template>
-<template #vi>
-
-> "{{Ban dich tieng Viet cua cau trich.}}"
-
-</template>
-</Parallel>
-</CalloutBox>
+<BiHeading :level="1" anchor="{{slug-chuong-1}}" en="Chapter 1: {{Ten chuong tieng Anh}}" vi="Chương 1: {{Ten chuong tieng Viet}}" />
 
 <Parallel>
 <template #en>
@@ -53,12 +37,13 @@ Tham chieu hinh luon dung <FigRef figs="1.1">Hình 1.1</FigRef> o ca 2 cot.
 </template>
 </Parallel>
 
-<figure id="fig-1-1" data-figs="1.1">
-  <img src="/figs/ch01/fig-1-1.jpg" alt="Fig. 1.1 {{mo ta ngan}}" />
-  <figcaption><strong>Fig. 1.1</strong> {{Caption tieng Anh}}.<br><strong>Hình 1.1</strong> {{Chu thich tieng Viet}}.</figcaption>
-</figure>
+<CodeCaption en="Code · {{Mo ta ngan EN}}" vi="Mã lệnh · {{Mo ta ngan VI}}" />
 
-## {{Section heading in English}}
+```bash
+{{lenh dung chung cho ca 2 cot (khong dich code)}}
+```
+
+<BiHeading anchor="{{anchor-muc-2}}" en="{{Section heading in English}}" vi="{{Tieu de muc tieng Viet}}" />
 
 <Parallel>
 <template #en>
@@ -91,7 +76,12 @@ $$E = mc^2$$
 </template>
 </Parallel>
 
-<CalloutBox type="example" badge="Example · Ví dụ">
+<figure id="fig-1-1" data-figs="1.1">
+  <img src="/figs/ch01/fig-1-1.jpg" alt="Fig. 1.1 {{mo ta ngan}}" />
+  <figcaption><strong>Fig. 1.1</strong> {{Caption tieng Anh}}.<br><strong>Hình 1.1</strong> {{Chu thich tieng Viet}}.</figcaption>
+</figure>
+
+<CalloutBox type="example" badge="Ví dụ · Example">
 
 <Parallel compact>
 <template #en>
@@ -108,7 +98,7 @@ $$E = mc^2$$
 
 </CalloutBox>
 
-## Chapter Summary
+<BiHeading anchor="{{anchor-tom-tat}}" en="Chapter Summary" vi="Tóm tắt chương" />
 
 <Parallel>
 <template #en>
@@ -128,11 +118,13 @@ $$E = mc^2$$
 
 ## Ghi chú bắt buộc khi AI viết trang
 
-1. `prev`/`next` trong frontmatter: chương đầu bỏ `prev`, chương cuối bỏ `next`.
-2. `figure id` dùng gạch nối (`fig-1-1`), `data-figs`/`FigRef figs` dùng chấm (`1.1`).
-3. Ảnh EN ở `site/public/figs/chXX/fig-1-1.jpg`, bản VI đối xứng ở
+1. `aside: false` cho mọi trang nội dung (đã bỏ cột phải, chỉ giữ sidebar trái).
+2. Tiêu đề H1/H2 **luôn dùng `<BiHeading>`**, không dùng `#`/`##` Markdown: `anchor` là id neo (chữ thường, gạch nối, không dấu) và **phải khớp** link sidebar (`/ch01/{{slug}}#{{anchor}}`).
+3. Code giống hệt 2 cột thì **không lặp trong `<Parallel>`**: đặt 1 khối code duy nhất sau `<CodeCaption en="..." vi="..." />`.
+4. `figure id` dùng gạch nối (`fig-1-1`), `data-figs`/`FigRef figs` dùng chấm (`1.1`).
+5. Ảnh EN ở `site/public/figs/chXX/fig-1-1.jpg`, bản VI đối xứng ở
    `site/public/figs-vi/chXX/fig-1-1.jpg` (chưa Việt hóa thì copy y ảnh EN sang).
-4. `CalloutBox type`: `takeaway` | `example` | `note` | `warning` (sách Toán thêm
+6. `CalloutBox type`: `takeaway` | `example` | `note` | `warning` (sách Toán thêm
    `definition` | `theorem` | `proof` theo `BILINGUAL_BOOK_RULE.md` §4.3).
-5. Không dùng URL `/en/`, `/vi/` riêng — mọi thứ nằm chung 1 trang.
-6. Xong mỗi trang: chạy `npm run check` ở thư mục gốc.
+7. Không dùng URL `/en/`, `/vi/` riêng — mọi thứ nằm chung 1 trang.
+8. Xong mỗi trang: chạy `npm run check` ở thư mục gốc.
