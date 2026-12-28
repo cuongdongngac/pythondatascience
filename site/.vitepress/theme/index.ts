@@ -7,6 +7,7 @@ import CalloutBox from './components/CalloutBox.vue';
 import SharedBlock from './components/SharedBlock.vue';
 import ChapterNav from './components/ChapterNav.vue';
 import CodeCaption from './components/CodeCaption.vue';
+import BiHeading from './components/BiHeading.vue';
 import FigLangControl from './components/FigLangControl.vue';
 import LanguageToggle from './components/LanguageToggle.vue';
 import PwaInstall from './components/PwaInstall.vue';
@@ -23,6 +24,7 @@ export default {
     app.component('SharedBlock', SharedBlock);
     app.component('ChapterNav', ChapterNav);
     app.component('CodeCaption', CodeCaption);
+    app.component('BiHeading', BiHeading);
     app.component('FigLangControl', FigLangControl);
     app.component('LanguageToggle', LanguageToggle);
     app.component('PwaInstall', PwaInstall);

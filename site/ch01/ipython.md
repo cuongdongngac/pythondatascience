@@ -10,9 +10,7 @@ next:
   link: "/ch02/numpy"
 ---
 
-# Chapter 1: IPython: Beyond Normal Python
-
-<p class="chapter-subtitle-vi">Chương 1: IPython — Vượt xa Python thường</p>
+<BiHeading :level="1" anchor="chapter-1-ipython-beyond-normal-python" en="Chapter 1: IPython: Beyond Normal Python" vi="Chương 1: IPython — Vượt xa Python thường" />
 
 <Parallel>
 <template #en>
@@ -40,9 +38,7 @@ Bên cạnh giao diện tương tác hữu ích cho Python, IPython còn bổ su
 </template>
 </Parallel>
 
-## Shell or Notebook? {#shell-or-notebook}
-
-<p class="chapter-subtitle-vi">Dùng Shell hay Notebook?</p>
+<BiHeading anchor="shell-or-notebook" en="Shell or Notebook?" vi="Dùng Shell hay Notebook?" />
 
 <Parallel>
 <template #en>
@@ -76,9 +72,7 @@ Bạn khởi động trình thông dịch IPython bằng cách gõ `ipython` tr�
 $ jupyter notebook
 ```
 
-## Help and Documentation in IPython {#help-and-documentation-in-ipython}
-
-<p class="chapter-subtitle-vi">Trợ giúp và tài liệu trong IPython</p>
+<BiHeading anchor="help-and-documentation-in-ipython" en="Help and Documentation in IPython" vi="Trợ giúp và tài liệu trong IPython" />
 
 <Parallel>
 <template #en>
@@ -119,9 +113,7 @@ Docstring: len(object) -> integer
 
 </CalloutBox>
 
-## IPython Magic Commands {#ipython-magic-commands}
-
-<p class="chapter-subtitle-vi">Lệnh ma thuật (magic command) của IPython</p>
+<BiHeading anchor="ipython-magic-commands" en="IPython Magic Commands" vi="Lệnh ma thuật (magic command) của IPython" />
 
 <Parallel>
 <template #en>
@@ -154,7 +146,7 @@ Bản dịch đầy đủ từng tiểu mục (tự hoàn thiện bằng Tab, ph
 </template>
 </Parallel>
 
-## Tom tat chuong · Chapter Summary {#tom-tat-chuong-chapter-summary}
+<BiHeading anchor="tom-tat-chuong-chapter-summary" en="Chapter Summary" vi="Tóm tắt chương" />
 
 <Parallel>
 <template #en>

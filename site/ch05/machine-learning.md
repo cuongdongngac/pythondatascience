@@ -7,9 +7,7 @@ prev:
   link: "/ch04/matplotlib"
 ---
 
-# Chapter 5: Machine Learning
-
-<p class="chapter-subtitle-vi">Chương 5: Học máy</p>
+<BiHeading :level="1" anchor="chapter-5-machine-learning" en="Chapter 5: Machine Learning" vi="Chương 5: Học máy" />
 
 <Parallel>
 <template #en>
@@ -24,9 +22,7 @@ Scikit-Learn cung cấp cài đặt Python gọn và hiệu quả cho các thu�
 </template>
 </Parallel>
 
-## The Estimator API and Model Validation {#the-estimator-api-and-model-validation}
-
-<p class="chapter-subtitle-vi">API bộ ước lượng và kiểm định mô hình</p>
+<BiHeading anchor="the-estimator-api-and-model-validation" en="The Estimator API and Model Validation" vi="API bộ ước lượng và kiểm định mô hình" />
 
 <Parallel>
 <template #en>
@@ -59,7 +55,7 @@ Never judge a model on its training data: split with `train_test_split`, or bett
   <figcaption><strong>Fig. 5.1</strong> Machine learning concepts.<br><strong>Hình 5.1</strong> Khái niệm học máy (ảnh gốc tiếng Anh, bản Việt hóa đang thực hiện; nếu file thiếu sẽ thay bằng ảnh có sẵn trong đợt dựng tiếp theo).</figcaption>
 </figure>
 
-## Tom tat chuong · Chapter Summary {#tom-tat-chuong-chapter-summary}
+<BiHeading anchor="tom-tat-chuong-chapter-summary" en="Chapter Summary" vi="Tóm tắt chương" />
 
 <Parallel>
 <template #en>

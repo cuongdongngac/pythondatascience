@@ -10,9 +10,7 @@ next:
   link: "/ch03/pandas"
 ---
 
-# Chapter 2: Introduction to NumPy
-
-<p class="chapter-subtitle-vi">Chương 2: Giới thiệu NumPy</p>
+<BiHeading :level="1" anchor="chapter-2-introduction-to-numpy" en="Chapter 2: Introduction to NumPy" vi="Chương 2: Giới thiệu NumPy" />
 
 <Parallel>
 <template #en>
@@ -27,9 +25,7 @@ NumPy (viết tắt của Numerical Python, Python số học) cung cấp giao d
 </template>
 </Parallel>
 
-## Understanding Data Types in Python {#understanding-data-types-in-python}
-
-<p class="chapter-subtitle-vi">Hiểu kiểu dữ liệu trong Python</p>
+<BiHeading anchor="understanding-data-types-in-python" en="Understanding Data Types in Python" vi="Hiểu kiểu dữ liệu trong Python" />
 
 <Parallel>
 <template #en>
@@ -62,9 +58,7 @@ Một số nguyên Python không chỉ là số nguyên máy thô — nó là co
   <figcaption><strong>Fig. 2.2</strong> Dynamic-type list versus fixed-type array storage.<br><strong>Hình 2.2</strong> List kiểu động so với mảng kiểu cố định (ảnh gốc tiếng Anh, bản Việt hóa đang thực hiện).</figcaption>
 </figure>
 
-## Creating Arrays {#creating-arrays}
-
-<p class="chapter-subtitle-vi">Tạo mảng</p>
+<BiHeading anchor="creating-arrays" en="Creating Arrays" vi="Tạo mảng" />
 
 <Parallel>
 <template #en>
@@ -87,9 +81,7 @@ In [2]: x = np.array([1, 4, 2, 5, 3])
 In [3]: x = np.array([1, 4, 2, 5, 3], dtype=float)
 ```
 
-## Array Indexing, Slicing and Reshaping {#array-indexing-slicing-and-reshaping}
-
-<p class="chapter-subtitle-vi">Đánh chỉ số, cắt lát và đổi hình dạng mảng</p>
+<BiHeading anchor="array-indexing-slicing-and-reshaping" en="Array Indexing, Slicing and Reshaping" vi="Đánh chỉ số, cắt lát và đổi hình dạng mảng" />
 
 <Parallel>
 <template #en>
@@ -104,9 +96,7 @@ Bạn truy cập phần tử đơn bằng `x[0]`, mảng con bằng lát cắt n
 </template>
 </Parallel>
 
-## Universal Functions and Aggregation {#universal-functions-and-aggregation}
-
-<p class="chapter-subtitle-vi">Hàm toàn cục và phép gộp</p>
+<BiHeading anchor="universal-functions-and-aggregation" en="Universal Functions and Aggregation" vi="Hàm toàn cục và phép gộp" />
 
 <Parallel>
 <template #en>
@@ -121,9 +111,7 @@ Hàm toàn cục (universal function, ufunc) của NumPy cài đặt phép tính
 </template>
 </Parallel>
 
-## Broadcasting, Sorting and Structured Arrays {#broadcasting-sorting-and-structured-arrays}
-
-<p class="chapter-subtitle-vi">Lan truyền, sắp xếp và mảng có cấu trúc</p>
+<BiHeading anchor="broadcasting-sorting-and-structured-arrays" en="Broadcasting, Sorting and Structured Arrays" vi="Lan truyền, sắp xếp và mảng có cấu trúc" />
 
 <Parallel>
 <template #en>
@@ -143,7 +131,7 @@ Lan truyền (broadcasting) căn chỉnh các mảng khác hình dạng theo ba 
   <figcaption><strong>Fig. 2.1</strong> NumPy array concepts.<br><strong>Hình 2.1</strong> Khái niệm mảng NumPy (ảnh gốc tiếng Anh, bản Việt hóa đang thực hiện).</figcaption>
 </figure>
 
-## Tom tat chuong · Chapter Summary {#tom-tat-chuong-chapter-summary}
+<BiHeading anchor="tom-tat-chuong-chapter-summary" en="Chapter Summary" vi="Tóm tắt chương" />
 
 <Parallel>
 <template #en>

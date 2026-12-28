@@ -10,9 +10,7 @@ next:
   link: "/ch04/matplotlib"
 ---
 
-# Chapter 3: Data Manipulation with Pandas
-
-<p class="chapter-subtitle-vi">Chương 3: Thao tác dữ liệu với Pandas</p>
+<BiHeading :level="1" anchor="chapter-3-data-manipulation-with-pandas" en="Chapter 3: Data Manipulation with Pandas" vi="Chương 3: Thao tác dữ liệu với Pandas" />
 
 <Parallel>
 <template #en>
@@ -27,9 +25,7 @@ Pandas cung cấp đối tượng `Series` (mảng một chiều có nhãn) và 
 </template>
 </Parallel>
 
-## Introducing Pandas Objects {#introducing-pandas-objects}
-
-<p class="chapter-subtitle-vi">Các đối tượng Pandas</p>
+<BiHeading anchor="introducing-pandas-objects" en="Introducing Pandas Objects" vi="Các đối tượng Pandas" />
 
 <Parallel>
 <template #en>
@@ -79,9 +75,7 @@ Bạn dựng `DataFrame` từ một `Series`, từ dict các `Series`, hay từ 
 </template>
 </Parallel>
 
-## Data Indexing, Missing Data and Combining {#data-indexing-missing-data-and-combining}
-
-<p class="chapter-subtitle-vi">Đánh chỉ số, dữ liệu khuyết và kết hợp</p>
+<BiHeading anchor="data-indexing-missing-data-and-combining" en="Data Indexing, Missing Data and Combining" vi="Đánh chỉ số, dữ liệu khuyết và kết hợp" />
 
 <Parallel>
 <template #en>
@@ -109,9 +103,7 @@ Kết hợp tập dữ liệu bằng `pd.concat` (chồng theo hàng hay cột, 
 </template>
 </Parallel>
 
-## Aggregation, Grouping and Time Series {#aggregation-grouping-and-time-series}
-
-<p class="chapter-subtitle-vi">Gộp, nhóm và chuỗi thời gian</p>
+<BiHeading anchor="aggregation-grouping-and-time-series" en="Aggregation, Grouping and Time Series" vi="Gộp, nhóm và chuỗi thời gian" />
 
 <Parallel>
 <template #en>
@@ -131,7 +123,7 @@ Các phép gộp đơn (`sum`, `mean`, `min`, `max`, `describe`) mở rộng th�
   <figcaption><strong>Fig. 3.1</strong> Pandas data structures.<br><strong>Hình 3.1</strong> Cấu trúc dữ liệu Pandas (ảnh gốc tiếng Anh, bản Việt hóa đang thực hiện).</figcaption>
 </figure>
 
-## Tom tat chuong · Chapter Summary {#tom-tat-chuong-chapter-summary}
+<BiHeading anchor="tom-tat-chuong-chapter-summary" en="Chapter Summary" vi="Tóm tắt chương" />
 
 <Parallel>
 <template #en>

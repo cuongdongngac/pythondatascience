@@ -10,9 +10,7 @@ next:
   link: "/ch01/ipython"
 ---
 
-# Preface
-
-<p class="chapter-subtitle-vi">Lời nói đầu</p>
+<BiHeading :level="1" anchor="preface" en="Preface" vi="Lời nói đầu" />
 
 <Parallel>
 <template #en>
@@ -40,9 +38,7 @@ Từ đó, bạn hãy xem khoa học dữ liệu không phải một miền ki�
 </template>
 </Parallel>
 
-## Who Is This Book For? {#who-is-this-book-for}
-
-<p class="chapter-subtitle-vi">Sách này dành cho ai?</p>
+<BiHeading anchor="who-is-this-book-for" en="Who Is This Book For?" vi="Sách này dành cho ai?" />
 
 <Parallel>
 <template #en>
@@ -70,9 +66,7 @@ Sách này không phải giáo trình nhập môn Python hay lập trình nói c
 </template>
 </Parallel>
 
-## Why Python? {#why-python}
-
-<p class="chapter-subtitle-vi">Vì sao lại là Python?</p>
+<BiHeading anchor="why-python" en="Why Python?" vi="Vì sao lại là Python?" />
 
 <Parallel>
 <template #en>
@@ -104,9 +98,7 @@ Các thuật ngữ lõi giữ nguyên tiếng Anh trong toàn sách: **stack** (
 
 </CalloutBox>
 
-## Outline of This Book {#outline-of-this-book}
-
-<p class="chapter-subtitle-vi">Bố cục cuốn sách</p>
+<BiHeading anchor="outline-of-this-book" en="Outline of This Book" vi="Bố cục cuốn sách" />
 
 <Parallel>
 <template #en>
@@ -121,9 +113,7 @@ Mỗi chương tập trung vào một gói hoặc công cụ tạo nên mảnh g
 </template>
 </Parallel>
 
-## Installation Considerations {#installation-considerations}
-
-<p class="chapter-subtitle-vi">Lưu ý cài đặt</p>
+<BiHeading anchor="installation-considerations" en="Installation Considerations" vi="Lưu ý cài đặt" />
 
 <Parallel>
 <template #en>
@@ -144,7 +134,7 @@ Có nhiều cách cài Python, nhưng cho khoa học dữ liệu tôi khuyên d�
 conda install numpy pandas scikit-learn matplotlib seaborn ipython-notebook
 ```
 
-## Tom tat · Summary {#tom-tat-summary}
+<BiHeading anchor="tom-tat-summary" en="Summary" vi="Tóm tắt" />
 
 <Parallel>
 <template #en>

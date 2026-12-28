@@ -10,9 +10,7 @@ next:
   link: "/ch05/machine-learning"
 ---
 
-# Chapter 4: Visualization with Matplotlib
-
-<p class="chapter-subtitle-vi">Chương 4: Trực quan hóa với Matplotlib</p>
+<BiHeading :level="1" anchor="chapter-4-visualization-with-matplotlib" en="Chapter 4: Visualization with Matplotlib" vi="Chương 4: Trực quan hóa với Matplotlib" />
 
 <Parallel>
 <template #en>
@@ -27,9 +25,7 @@ Matplotlib cung cấp kiểu vẽ thủ tục giống MATLAB (`pyplot`) lẫn gi
 </template>
 </Parallel>
 
-## General Tips and Interfaces {#general-tips-and-interfaces}
-
-<p class="chapter-subtitle-vi">Mẹo chung và các giao diện</p>
+<BiHeading anchor="general-tips-and-interfaces" en="General Tips and Interfaces" vi="Mẹo chung và các giao diện" />
 
 <Parallel>
 <template #en>
@@ -62,7 +58,7 @@ Các kiểu đồ thị cốt lõi: `ax.plot` (đồ thị đường với màu,
   <figcaption><strong>Fig. 4.1</strong> Matplotlib plotting concepts.<br><strong>Hình 4.1</strong> Khái niệm vẽ đồ thị Matplotlib (ảnh gốc tiếng Anh, bản Việt hóa đang thực hiện).</figcaption>
 </figure>
 
-## Tom tat chuong · Chapter Summary {#tom-tat-chuong-chapter-summary}
+<BiHeading anchor="tom-tat-chuong-chapter-summary" en="Chapter Summary" vi="Tóm tắt chương" />
 
 <Parallel>
 <template #en>
